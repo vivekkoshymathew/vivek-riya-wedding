@@ -98,6 +98,32 @@ p { max-width:650px; margin:12px auto; }
   overflow:visible;
 }
 
+/* WEDDING LIVESTREAM */
+.livestream-card {
+  max-width:700px;
+  margin:28px auto 0;
+  padding:34px 24px;
+  background:#fffaf0;
+  border:1px solid #c5a15f;
+  box-shadow:0 12px 32px #3b101f12;
+}
+.livestream-card p {
+  max-width:560px;
+}
+.livestream-date {
+  color:#916629;
+  font-size:1rem;
+  letter-spacing:.04em;
+  margin:18px auto;
+}
+.livestream-btn {
+  margin-top:12px;
+  min-width:210px;
+}
+@media(max-width:600px) {
+  .livestream-card { padding:27px 17px; }
+}
+
 .section { padding:65px 20px; }
 .inner { max-width:900px; margin:auto; }
 .hero {
@@ -262,6 +288,32 @@ footer { padding:35px 15px 85px; color:#e6d5bd; }
       <div class="count-box"><strong id="seconds">--</strong><span>Seconds</span></div>
     </div>
     <p class="gold" id="countMessage"></p>
+  </div>
+</section>
+
+<!-- WEDDING LIVESTREAM -->
+<section class="section light" id="livestream">
+  <div class="inner">
+    <div class="livestream-card">
+      <p class="eyebrow">Join us online</p>
+      <h2>Watch Our Wedding Live</h2>
+      <p>
+        We warmly invite you to join us online and witness our wedding ceremony,
+        wherever you are. Be part of this special moment as we begin our journey together.
+      </p>
+      <p class="livestream-date">
+        Wednesday · 13 January 2027 · 3:00 PM IST
+      </p>
+      <a
+        class="btn livestream-btn"
+        href="https://www.youtube.com/live/6tjTSonYqqg"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Watch Vivek and Riya's wedding ceremony live on YouTube"
+      >
+        Watch Live on YouTube ↗
+      </a>
+    </div>
   </div>
 </section>
 
