@@ -234,6 +234,26 @@ footer { padding:35px 15px 85px; color:#e6d5bd; }
 @media(prefers-reduced-motion:reduce) {
   *,*:before,*:after { animation:none!important;scroll-behavior:auto!important;transition:none!important; }
 }
+
+/* Ensure the wedding livestream is always visible in the page flow. */
+#livestream {
+  display:block !important;
+  visibility:visible !important;
+  opacity:1 !important;
+  position:relative;
+  z-index:2;
+  min-height:260px;
+}
+#livestream .inner,
+#livestream .livestream-card {
+  display:block !important;
+  visibility:visible !important;
+  opacity:1 !important;
+}
+#livestream .livestream-card {
+  background:#fffaf0 !important;
+  color:#3b101f !important;
+}
 </style>
 </head>
 <body>
